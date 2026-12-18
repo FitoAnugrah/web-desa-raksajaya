@@ -1,0 +1,63 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f163902486.jpg",
+   "files": [
+    "photo-f163902486-500.jpg",
+    "photo-f163902486-960.jpg",
+    "photo-f163902486-1280.jpg",
+    "photo-f163902486.jpg"
+   ],
+   "id": "f163902486",
+   "alt": "Gunung, sawah di pagi hari",
+   "by": "Oci 1985",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gunung,_sawah_di_pagi_hari.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f197578047.jpg",
+   "files": [
+    "photo-f197578047-500.jpg",
+    "photo-f197578047-960.jpg",
+    "photo-f197578047.jpg"
+   ],
+   "id": "f197578047",
+   "alt": "Hamparan Sawah Hijau Kelurahan Lubuk Buaya",
+   "by": "DahliaDahlia Putri",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamparan_Sawah_Hijau_Kelurahan_Lubuk_Buaya.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f152722165-500.jpg",
+   "files": [
+    "photo-f152722165-500.jpg"
+   ],
+   "id": "f152722165",
+   "alt": "Rice terraces, Bali",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f114405882-960.jpg",
+   "files": [
+    "photo-f114405882-500.jpg",
+    "photo-f114405882-960.jpg"
+   ],
+   "id": "f114405882",
+   "alt": "Hamparan Persawahan Desa Baru",
+   "by": "Jundev",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamparan_Persawahan_Desa_Baru.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

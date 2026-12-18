@@ -1,0 +1,21 @@
+{
+  "categories": [
+    {
+      "id": "pendidikan",
+      "name": "Pendidikan",
+      "items": [
+        {
+          "name": "",
+          "description": "",
+          "address": "",
+          "latitude": null,
+          "longitude": null,
+          "image": "",
+          "isDraft": true
+        }
+      ]
+    }
+  ],
+  "source": "",
+  "isDraft": true
+}

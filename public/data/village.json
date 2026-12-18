@@ -1,0 +1,94 @@
+{
+  "identity": {
+    "name": "Raksajaya",
+    "fullName": "Desa Raksajaya",
+    "administrativeCode": "32.06.12.2010",
+    "address": {
+      "street": "Kampung Gembor",
+      "district": "Sodonghilir",
+      "regency": "Tasikmalaya",
+      "province": "Jawa Barat",
+      "postalCode": "46473"
+    },
+    "establishmentYear": 1981,
+    "founder": "Bapak Mayor Soleh"
+  },
+  "geography": {
+    "area": {
+      "value": 463.8,
+      "unit": "Ha"
+    },
+    "coordinates": {
+      "latitude": -7.4917,
+      "longitude": 108.0858
+    },
+    "boundaries": {
+      "north": "Desa Cipaingeun (Kec. Sodonghilir)",
+      "south": "Desa Sepatnunggal (Kec. Sodonghilir)",
+      "east": "Desa Cigunung (Kec. Parungponteng)",
+      "west": "Desa Muncang (Kec. Sodonghilir)"
+    }
+  },
+  "history": {
+    "narrative": "Nama Raksajaya diambil dari 2 tokoh penting yaitu Raksa dan Jaya. Wilayah Sodonghilir merupakan kawasan pegunungan agraris, perkebunan, dan hutan rakyat yang dahulu berada di bawah lingkup Distrik Taraju.",
+    "timeline": [
+      {
+        "year": 1874,
+        "event": "Masa Awal & Latar Kewilayahan",
+        "description": "Pemekaran pemerintahan desa ke Sodonghilir. Permukiman penduduk di wilayah Raksajaya tumbuh dari kampung-kampung pertanian yang mengandalkan sektor persawahan dan hasil kebun."
+      },
+      {
+        "year": 1981,
+        "event": "Pembentukan Desa Definitif",
+        "description": "Desa Raksajaya terbentuk sebagai desa definitif dengan kode wilayah Kemendagri 32.06.12.2010 dan pusat pemerintahan berlokasi di Kampung Gembor."
+      },
+      {
+        "year": 2014,
+        "event": "Era Otonomi Desa & Infrastruktur",
+        "description": "Bergulirnya program Dana Desa mendorong percepatan pembangunan fisik dan sosial dasar, termasuk pembangunan Gedung Serba Guna desa."
+      },
+      {
+        "year": 2021,
+        "event": "Penguatan Ekonomi & Tata Kelola Modern",
+        "description": "Desa Raksajaya mulai mengarahkan pembangunan pada kemandirian ekonomi warga melalui pengesahan badan hukum BUM Desa Amanah."
+      }
+    ],
+    "importantEvents": [
+      {
+        "date": "2012",
+        "title": "Penetapan Jaringan Infrastruktur Jalan Desa dalam RTRW Kabupaten",
+        "description": "Melalui Peraturan Daerah Kabupaten Tasikmalaya Nomor 2 Tahun 2012, ruas-ruas strategis di Desa Raksajaya resmi ditetapkan sebagai bagian dari sistem jaringan jalan lokal."
+      },
+      {
+        "date": "Oktober 2018",
+        "title": "Pembangunan dan Peresmian Madrasah Diniyah Desa",
+        "description": "Pemerintah Desa Raksajaya meresmikan fasilitas Madrasah Diniyah sebagai bagian dari penguatan sarana pendidikan keagamaan nonformal."
+      },
+      {
+        "date": "Maret 2019",
+        "title": "Tuan Rumah Gebyar HIMPAUDI Tingkat Kecamatan",
+        "description": "Desa Raksajaya dipercaya menjadi tuan rumah kegiatan Gebyar HIMPAUDI se-Kecamatan Sodonghilir."
+      },
+      {
+        "date": "Akhir 2019",
+        "title": "Pemilihan Kepala Desa Serentak",
+        "description": "Pelaksanaan Pilkades demokratis yang menetapkan Cecep Darmawan sebagai Kepala Desa Raksajaya."
+      },
+      {
+        "date": "13 Juli 2021",
+        "title": "Pendaftaran Resmi Badan Hukum BUM Desa Amanah",
+        "description": "Tonggak kelembagaan ekonomi desa melalui pendaftaran resmi BUM Desa Amanah sebagai unit penggerak usaha ekonomi masyarakat."
+      },
+      {
+        "date": "Oktober 2024",
+        "title": "Musyawarah Desa Penetapan Perubahan RPJMDes 2019–2027",
+        "description": "Pemerintah Desa bersama BPD menetapkan dokumen perubahan RPJMDes dengan prioritas lanjutan pembangunan jalan di seluruh kedusunan."
+      },
+      {
+        "date": "November 2026",
+        "title": "Penanganan Bencana Tanah Longsor",
+        "description": "Curah hujan tinggi memicu bencana tanah longsor di sejumlah titik termasuk di wilayah Desa Raksajaya yang ditangani melalui kerja bakti warga."
+      }
+    ]
+  }
+}

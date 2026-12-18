@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "dataYear": 2024,
+    "source": "Data Desa Raksajaya",
+    "lastUpdated": "2024-12-14"
+  },
+  "summary": {
+    "totalPopulation": 5046,
+    "totalHouseholds": 1734,
+    "maleCount": 2520,
+    "femaleCount": 2526
+  },
+  "ageGroups": [
+    {
+      "range": "0-17 tahun",
+      "count": 1458,
+      "percentage": 28.9
+    },
+    {
+      "range": "18-55 tahun",
+      "count": 760,
+      "percentage": 15.1
+    },
+    {
+      "range": "55 tahun ke atas",
+      "count": 2766,
+      "percentage": 54.8
+    }
+  ],
+  "administrativeDivisions": {
+    "rt": 29,
+    "rw": 11,
+    "hamlets": 5
+  }
+}

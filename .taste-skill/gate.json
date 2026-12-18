@@ -1,0 +1,1256 @@
+{
+ "start": "2026-12-16T16:53:24.347Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-16T17:24:37.394Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 34,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T17:27:06.190Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 32,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T17:29:41.743Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 28,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "dist/index.html",
+  "dir": "D:\\Project Web\\Web Desa",
+  "kind": "place",
+  "start": "2026-12-16T16:53:24.347Z",
+  "by": "start.mjs",
+  "url": null,
+  "root": "dist",
+  "category": "profil desa",
+  "primary": "Lihat profil desa"
+ },
+ "manual": true,
+ "roundKey": "7863111445391e18:1578fe72",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "7863111445391e18",
+ "page": "dist/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "phone-number",
+    "where": "div.grid.grid-cols-1 > div:nth-of-type(3) > nav.text-sm > a.flink.underline:nth-of-type(1) \"tel:085302650566\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:085302650566\"; a visitor can dial it and reach a stranger",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.grid.grid-cols-1 > div:nth-of-type(3) > nav.text-sm > a.flink.underline:nth-of-type(1) \"tel:085302650566\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > a.inline-flex.items-center \"Lihat profil desa\"",
+    "msg": "Tab stop 10, a \"Lihat profil desa\": its focus change is faint: 2.02:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > a.inline-flex.items-center \"Lihat profil desa\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(2) > a.photo-link.block \"Lihat profil desa\"",
+    "msg": "Tab stop 11, a \"Lihat profil desa\": its focus change is faint: 2.02:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(2) > a.photo-link.block \"Lihat profil desa\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "div#root > div.min-h-screen.flex > footer \"Desa RaksajayaKecamatan Sodonghilir, Kab\"",
+    "msg": "the section is 517px tall (0.6 screens), 383px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "div#root > div.min-h-screen.flex > footer \"Desa RaksajayaKecamatan Sodonghilir, Kab\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya2.520Penduduk la\"",
+    "msg": "the screen at scroll 3217px (the top of section 5) shows 318px of section 4 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya2.520Penduduk la\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#root \"Langsung ke kontenRaksajayaBerandaProfil\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#root \"Langsung ke kontenRaksajayaBerandaProfil\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#top > section.hero-place > div.wrap \"Kecamatan Sodonghilir · Kabupaten Tasikm\"",
+    "msg": "the hero's .wrap holds 1 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#top > section.hero-place > div.wrap \"Kecamatan Sodonghilir · Kabupaten Tasikm\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section.hero-place > div.wrap > div.hero-enter.inline-block > div.px-7.py-7 \"Kecamatan Sodonghilir · Kabupaten Tasikm\"",
+    "msg": "a box over half the container wide runs 96-736px, not on the container's lines at 96-1344px (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section.hero-place > div.wrap > div.hero-enter.inline-block > div.px-7.py-7 \"Kecamatan Sodonghilir · Kabupaten Tasikm\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "main#top > section.screen:nth-of-type(3) > div.wrap.py-20 > div.grid.grid-cols-1 \"Fasilitas umum desaDari 11 lembaga pendi\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 629, on none of the split lines 732 (k=6) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "main#top > section.screen:nth-of-type(3) > div.wrap.py-20 > div.grid.grid-cols-1 \"Fasilitas umum desaDari 11 lembaga pendi\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero-place / main#top > section.screen:nth-of-type(2)",
+    "msg": "79px between these sections, -64% against the median 221px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#top > section.hero-place / main#top > section.screen:nth-of-type(2)"
+    ]
+   },
+   {
+    "check": "collide",
+    "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > h2.font-display.text-3xl \"Sejarah desa Raksajaya\"",
+    "msg": "the words \"Sejarah desa Raksajaya\" and the card div.hero-enter.inline-block > div.px-7.py-7 of another section lie in one place: the words run out of their section, which is shorter than what it holds",
+    "fix": "on a phone nothing lies on anything else: let the section grow with its content (min-height for its screens, never a fixed height; --hm: 2 when it needs two) or cut what it holds; keep pictures and cards off the buttons; pad the page under a fixed bar by the bar's height (top: the first section; end: the footer)",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "collide"
+    ],
+    "wheres": [
+     "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > h2.font-display.text-3xl \"Sejarah desa Raksajaya\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "section.screen div.md:col-span-6 \"Sejarah desa RaksajayaNama Raksa\"",
+    "msg": "ends at x 704; the right line is 1344",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "section.screen div.md:col-span-6 \"Sejarah desa RaksajayaNama Raksa\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div \"1.734Kepala keluarga\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div \"1.734Kepala keluarga\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.font-display.text-3xl \"1.734\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.font-display.text-3xl \"1.734\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.text-xs \"Kepala keluarga\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.text-xs \"Kepala keluarga\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div \"5Dusun · 11 RW · 29 RT\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div \"5Dusun · 11 RW · 29 RT\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.font-display.text-3xl \"5\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.font-display.text-3xl \"5\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.text-xs \"Dusun · 11 RW · 29 RT\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.text-xs \"Dusun · 11 RW · 29 RT\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div.md:col-span-6",
+    "msg": "starts at x 736; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div.md:col-span-6"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div.md:col-span-7",
+    "msg": "starts at x 629.3; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div.md:col-span-7"
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "section.screen div.md:col-span-6 \"Demografi desa Raksajaya2.520Pen\"",
+    "msg": "ends at x 704; the right line is 1344",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "section.screen div.md:col-span-6 \"Demografi desa Raksajaya2.520Pen\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div \"2.526Penduduk perempuan\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div \"2.526Penduduk perempuan\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.font-display.text-3xl \"2.526\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.font-display.text-3xl \"2.526\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.text-xs \"Penduduk perempuan\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.text-xs \"Penduduk perempuan\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen div \"11 RW · 29 RTWilayah administras\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen div \"11 RW · 29 RTWilayah administras\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.font-display.text-3xl \"11 RW · 29 RT\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.font-display.text-3xl \"11 RW · 29 RT\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.screen p.text-xs \"Wilayah administrasi\"",
+    "msg": "starts at x 412; the lines are 96 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.screen p.text-xs \"Wilayah administrasi\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "section.screen section.screen \"Fasilitas umum desaDari 11 lemba\"",
+    "msg": "its content fills 47% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "section.screen section.screen \"Fasilitas umum desaDari 11 lemba\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "section.screen section.screen \"Demografi desa Raksajaya2.520Pen\"",
+    "msg": "its content fills 45% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "section.screen section.screen \"Demografi desa Raksajaya2.520Pen\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-buttons",
+    "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > a.inline-flex.items-center \"Lihat semua fasilitas\"",
+    "msg": "\"Lihat semua fasilitas\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"Lihat data demografi\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Lihat profil desa\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero-place / main#top > section.screen:nth-of-type(2)",
+    "msg": "271px between these sections, -40% against the median 454px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.flex.items-center > nav.hidden.items-center > a.relative.inline-flex:nth-of-type(2) \"Profil\"",
+    "msg": "\"Profil\" goes to /profil, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.flex.items-center > nav.hidden.items-center > a.relative.inline-flex:nth-of-type(3) \"Pemerintahan\"",
+    "msg": "\"Pemerintahan\" goes to /pemerintahan, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.flex.items-center > nav.hidden.items-center > a.relative.inline-flex:nth-of-type(4) \"Demografi\"",
+    "msg": "\"Demografi\" goes to /demografi, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.flex.items-center > nav.hidden.items-center > a.relative.inline-flex:nth-of-type(5) \"Fasilitas\"",
+    "msg": "\"Fasilitas\" goes to /fasilitas, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.flex.items-center > nav.hidden.items-center > a.relative.inline-flex:nth-of-type(6) \"Kontak\"",
+    "msg": "\"Kontak\" goes to /kontak, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main#top > section.screen:nth-of-type(2) \"Sejarah desa Raksajaya\"",
+    "msg": "44% of the section is empty: 192px above its first content, 208px under its last (a.inline-flex.items-center), in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main#top > section.screen:nth-of-type(3) \"Fasilitas umum desa\"",
+    "msg": "47% of the section is empty: 208px above its first content, 224px under its last (a.photo-link.block), in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya\"",
+    "msg": "47% of the section is empty: 208px above its first content, 224px under its last (a.photo-link.block), in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "div#root > div.min-h-screen.flex > a.skip-link \"Langsung ke konten\"",
+    "msg": "the first Tab stop is \"Langsung ke konten\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#top > section.screen:nth-of-type(3) / main#top > section.screen:nth-of-type(4)",
+    "msg": "483px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya2.520Penduduk la\"",
+    "msg": "the content fills 45.4% of the section's height (409 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#top > section.screen:nth-of-type(3) \"Fasilitas umum desaDari 11 lembaga pendi\"",
+    "msg": "the content fills 47.2% of the section's height (425 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#top > section.screen:nth-of-type(2) \"Sejarah desa RaksajayaNama Raksajaya dia\"",
+    "msg": "the content fills 51.7% of the section's height (466 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.fixed.top-0 > div.wrap > div.flex.items-center > button.inline-flex.items-center",
+    "msg": "the nav is lopsided: its last item ends 12px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap.py-14 > div.mt-12.pt-6 > p.flink > a.underline.underline-offset-2 \"Foto melalui Wikimedia Commons\"",
+    "msg": "a 182x16px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "main#top > section.screen:nth-of-type(2) \"Sejarah desa Raksajaya\"",
+    "msg": "pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.screen:nth-of-type(3) / main#top > section.screen:nth-of-type(4)",
+    "msg": "302px between these sections, +37% against the median 221px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x2",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x2: \"5.046 / 1.734 / 463.8...\", \"2.520 / 2.526 / 1.458...\"",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 86,
+   "layout": 15
+  }
+ },
+ "open": [
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > a.inline-flex.items-center \"Lihat profil desa\"",
+   "msg": "Tab stop 10, a \"Lihat profil desa\": its focus change is faint: 2.02:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > a.inline-flex.items-center \"Lihat profil desa\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(2) > a.photo-link.block \"Lihat profil desa\"",
+   "msg": "Tab stop 11, a \"Lihat profil desa\": its focus change is faint: 2.02:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(2) > a.photo-link.block \"Lihat profil desa\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya2.520Penduduk la\"",
+   "msg": "the screen at scroll 3217px (the top of section 5) shows 318px of section 4 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#top > section.screen:nth-of-type(4) \"Demografi desa Raksajaya2.520Penduduk la\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#root \"Langsung ke kontenRaksajayaBerandaProfil\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#root \"Langsung ke kontenRaksajayaBerandaProfil\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#top > section.hero-place > div.wrap \"Kecamatan Sodonghilir · Kabupaten Tasikm\"",
+   "msg": "the hero's .wrap holds 1 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#top > section.hero-place > div.wrap \"Kecamatan Sodonghilir · Kabupaten Tasikm\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section.hero-place > div.wrap > div.hero-enter.inline-block > div.px-7.py-7 \"Kecamatan Sodonghilir · Kabupaten Tasikm\"",
+   "msg": "a box over half the container wide runs 96-736px, not on the container's lines at 96-1344px (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section.hero-place > div.wrap > div.hero-enter.inline-block > div.px-7.py-7 \"Kecamatan Sodonghilir · Kabupaten Tasikm\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "main#top > section.screen:nth-of-type(3) > div.wrap.py-20 > div.grid.grid-cols-1 \"Fasilitas umum desaDari 11 lembaga pendi\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 629, on none of the split lines 732 (k=6) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "main#top > section.screen:nth-of-type(3) > div.wrap.py-20 > div.grid.grid-cols-1 \"Fasilitas umum desaDari 11 lembaga pendi\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "main#top > section.hero-place / main#top > section.screen:nth-of-type(2)",
+   "msg": "79px between these sections, -64% against the median 221px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#top > section.hero-place / main#top > section.screen:nth-of-type(2)"
+   ]
+  },
+  {
+   "check": "collide",
+   "where": "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > h2.font-display.text-3xl \"Sejarah desa Raksajaya\"",
+   "msg": "the words \"Sejarah desa Raksajaya\" and the card div.hero-enter.inline-block > div.px-7.py-7 of another section lie in one place: the words run out of their section, which is shorter than what it holds",
+   "fix": "on a phone nothing lies on anything else: let the section grow with its content (min-height for its screens, never a fixed height; --hm: 2 when it needs two) or cut what it holds; keep pictures and cards off the buttons; pad the page under a fixed bar by the bar's height (top: the first section; end: the footer)",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "collide"
+   ],
+   "wheres": [
+    "div.wrap.py-20 > div.grid.grid-cols-1 > div:nth-of-type(1) > h2.font-display.text-3xl \"Sejarah desa Raksajaya\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "section.screen div.md:col-span-6 \"Sejarah desa RaksajayaNama Raksa\"",
+   "msg": "ends at x 704; the right line is 1344",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "section.screen div.md:col-span-6 \"Sejarah desa RaksajayaNama Raksa\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div \"1.734Kepala keluarga\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div \"1.734Kepala keluarga\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.font-display.text-3xl \"1.734\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.font-display.text-3xl \"1.734\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.text-xs \"Kepala keluarga\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.text-xs \"Kepala keluarga\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div \"5Dusun · 11 RW · 29 RT\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div \"5Dusun · 11 RW · 29 RT\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.font-display.text-3xl \"5\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.font-display.text-3xl \"5\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.text-xs \"Dusun · 11 RW · 29 RT\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.text-xs \"Dusun · 11 RW · 29 RT\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div.md:col-span-6",
+   "msg": "starts at x 736; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div.md:col-span-6"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div.md:col-span-7",
+   "msg": "starts at x 629.3; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div.md:col-span-7"
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "section.screen div.md:col-span-6 \"Demografi desa Raksajaya2.520Pen\"",
+   "msg": "ends at x 704; the right line is 1344",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "section.screen div.md:col-span-6 \"Demografi desa Raksajaya2.520Pen\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div \"2.526Penduduk perempuan\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div \"2.526Penduduk perempuan\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.font-display.text-3xl \"2.526\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.font-display.text-3xl \"2.526\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.text-xs \"Penduduk perempuan\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.text-xs \"Penduduk perempuan\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen div \"11 RW · 29 RTWilayah administras\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen div \"11 RW · 29 RTWilayah administras\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.font-display.text-3xl \"11 RW · 29 RT\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.font-display.text-3xl \"11 RW · 29 RT\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.screen p.text-xs \"Wilayah administrasi\"",
+   "msg": "starts at x 412; the lines are 96 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.screen p.text-xs \"Wilayah administrasi\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "section.screen section.screen \"Fasilitas umum desaDari 11 lemba\"",
+   "msg": "its content fills 47% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "section.screen section.screen \"Fasilitas umum desaDari 11 lemba\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "section.screen section.screen \"Demografi desa Raksajaya2.520Pen\"",
+   "msg": "its content fills 45% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "section.screen section.screen \"Demografi desa Raksajaya2.520Pen\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "phone-number",
+   "where": "div.grid.grid-cols-1 > div:nth-of-type(3) > nav.text-sm > a.flink.underline:nth-of-type(1) \"tel:085302650566\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:085302650566\"; a visitor can dial it and reach a stranger",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.grid.grid-cols-1 > div:nth-of-type(3) > nav.text-sm > a.flink.underline:nth-of-type(1) \"tel:085302650566\""
+   ],
+   "reason": "Nomor telepon dan email resmi desa diberikan langsung oleh brief PRD data.json sebagai kontak kantor desa yang sah."
+  },
+  {
+   "check": "section-height",
+   "where": "div#root > div.min-h-screen.flex > footer \"Desa RaksajayaKecamatan Sodonghilir, Kab\"",
+   "msg": "the section is 517px tall (0.6 screens), 383px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "div#root > div.min-h-screen.flex > footer \"Desa RaksajayaKecamatan Sodonghilir, Kab\""
+   ],
+   "reason": "Footer menutup halaman SPA multi-route; tingginya mengikuti jumlah kolom kontak, bukan section konten berjadwal layar."
+  }
+ ],
+ "warnCount": 22,
+ "at": "2026-12-16T17:29:41.745Z",
+ "openTold": true
+}

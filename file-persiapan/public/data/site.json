@@ -1,0 +1,48 @@
+{
+  "siteName": "Website Profil Desa",
+  "villageName": "NAMA DESA",
+  "tagline": "Mengenal potensi dan kehidupan desa",
+  "logo": "/images/logo-desa.png",
+  "favicon": "/images/favicon.png",
+  "language": "id",
+  "navigation": [
+    {
+      "label": "Beranda",
+      "path": "/"
+    },
+    {
+      "label": "Profil Desa",
+      "path": "/profil"
+    },
+    {
+      "label": "Pemerintahan",
+      "path": "/pemerintahan"
+    },
+    {
+      "label": "Demografi",
+      "path": "/demografi"
+    },
+    {
+      "label": "Potensi",
+      "path": "/potensi"
+    },
+    {
+      "label": "Galeri",
+      "path": "/galeri"
+    },
+    {
+      "label": "Kontak",
+      "path": "/kontak"
+    }
+  ],
+  "footerDescription": "Informasi resmi dan profil singkat desa.",
+  "seo": {
+    "title": "Website Profil Desa",
+    "description": "Informasi profil, pemerintahan, demografi, dan potensi desa.",
+    "keywords": [
+      "profil desa",
+      "informasi desa"
+    ]
+  },
+  "isDraft": true
+}

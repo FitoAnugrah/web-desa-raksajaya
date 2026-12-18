@@ -1,0 +1,22 @@
+{
+  "intro": "",
+  "categories": [
+    {
+      "id": "pertanian",
+      "name": "Pertanian",
+      "description": "",
+      "items": [
+        {
+          "name": "",
+          "description": "",
+          "image": "",
+          "location": "",
+          "publicContact": "",
+          "isDraft": true
+        }
+      ]
+    }
+  ],
+  "source": "",
+  "isDraft": true
+}

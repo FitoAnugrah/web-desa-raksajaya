@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "siteName": "Desa Raksajaya",
+    "tagline": "Desa Maju, Masyarakat Sejahtera",
+    "description": "Website resmi Desa Raksajaya, Kecamatan Sodonghilir, Kabupaten Tasikmalaya, Jawa Barat. Informasi lengkap tentang profil desa, pemerintahan, demografi, dan fasilitas umum.",
+    "keywords": ["Desa Raksajaya", "Sodonghilir", "Tasikmalaya", "Jawa Barat", "Pemerintah Desa", "Profil Desa"],
+    "language": "id",
+    "lastUpdated": "2024-12-14"
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Beranda",
+      "path": "/",
+      "enabled": true
+    },
+    {
+      "id": "profile",
+      "label": "Profil",
+      "path": "/profil",
+      "enabled": true
+    },
+    {
+      "id": "government",
+      "label": "Pemerintahan",
+      "path": "/pemerintahan",
+      "enabled": true
+    },
+    {
+      "id": "demographics",
+      "label": "Demografi",
+      "path": "/demografi",
+      "enabled": true
+    },
+    {
+      "id": "facilities",
+      "label": "Fasilitas",
+      "path": "/fasilitas",
+      "enabled": true
+    },
+    {
+      "id": "contact",
+      "label": "Kontak",
+      "path": "/kontak",
+      "enabled": true
+    }
+  ],
+  "footer": {
+    "copyrightText": "© 2024 Desa Raksajaya. Seluruh hak cipta dilindungi.",
+    "disclaimer": "Informasi yang ditampilkan di website ini adalah data resmi Pemerintah Desa Raksajaya."
+  },
+  "seo": {
+    "openGraph": {
+      "image": "/images/hero/desa-hero.jpg",
+      "type": "website"
+    }
+  }
+}

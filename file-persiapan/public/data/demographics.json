@@ -1,0 +1,26 @@
+{
+  "period": "TAHUN/PERIODE DATA",
+  "source": "",
+  "summary": {
+    "populationTotal": null,
+    "householdsTotal": null,
+    "maleTotal": null,
+    "femaleTotal": null
+  },
+  "ageGroups": [
+    {
+      "label": "0–5 tahun",
+      "value": null
+    },
+    {
+      "label": "6–17 tahun",
+      "value": null
+    },
+    {
+      "label": "18 tahun ke atas",
+      "value": null
+    }
+  ],
+  "byArea": [],
+  "isDraft": true
+}

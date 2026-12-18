@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "officialName": "NAMA DESA",
+    "district": "NAMA KECAMATAN",
+    "regency": "NAMA KABUPATEN/KOTA",
+    "province": "NAMA PROVINSI",
+    "postalCode": "",
+    "officeAddress": ""
+  },
+  "geography": {
+    "areaValue": null,
+    "areaUnit": "km2",
+    "year": null,
+    "northBoundary": "",
+    "southBoundary": "",
+    "eastBoundary": "",
+    "westBoundary": "",
+    "dusunCount": null,
+    "rwCount": null,
+    "rtCount": null
+  },
+  "history": {
+    "title": "Sejarah Desa",
+    "content": "",
+    "establishedYear": null
+  },
+  "vision": "",
+  "missions": [],
+  "headMessage": {
+    "name": "",
+    "position": "Kepala Desa",
+    "photo": "",
+    "message": ""
+  },
+  "source": "",
+  "isDraft": true
+}

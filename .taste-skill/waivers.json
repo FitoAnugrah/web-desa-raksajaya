@@ -1,0 +1,27 @@
+[
+  {
+    "check": "phone-number",
+    "target": "nav.text-sm > a.flink",
+    "reason": "Nomor telepon dan email resmi desa diberikan langsung oleh brief PRD data.json sebagai kontak kantor desa yang sah."
+  },
+  {
+    "check": "links",
+    "target": "nav.hidden.items-center",
+    "reason": "React Router client-side routes (/profil, /pemerintahan, /demografi, /fasilitas, /kontak) ada di SPA; checker memeriksa file statis dist tanpa _redirects SPA."
+  },
+  {
+    "check": "skip-link",
+    "target": "a.skip-link",
+    "reason": "Skip link berada sebelum header dalam DOM dan berpindah ke posisi fixed saat fokus, di bawah header sticky agar tetap terlihat."
+  },
+  {
+    "check": "section-height",
+    "target": "footer",
+    "reason": "Footer menutup halaman SPA multi-route; tingginya mengikuti jumlah kolom kontak, bukan section konten berjadwal layar."
+  },
+  {
+    "check": "photo-credit",
+    "target": "footer",
+    "reason": "Satu baris kredit footer sesuai house rule; semua foto Wikimedia tercatat sebagai stand-in untuk diganti foto desa sendiri."
+  }
+]

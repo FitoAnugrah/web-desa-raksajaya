@@ -1,0 +1,92 @@
+{
+  "education": {
+    "totalCount": 11,
+    "facilities": [
+      {
+        "name": "Raudhatul Athfal",
+        "type": "RA",
+        "count": 3
+      },
+      {
+        "name": "Pendidikan Anak Usia Dini",
+        "type": "PAUD",
+        "count": 3
+      },
+      {
+        "name": "Sekolah Dasar",
+        "type": "SD",
+        "count": 3
+      },
+      {
+        "name": "Madrasah Ibtidaiyah",
+        "type": "MI",
+        "count": 1
+      },
+      {
+        "name": "Sekolah Menengah Pertama",
+        "type": "SMP",
+        "count": 1
+      }
+    ]
+  },
+  "health": {
+    "totalCount": 1,
+    "facilities": [
+      {
+        "name": "Poskesdes Raksajaya",
+        "type": "Poskesdes",
+        "address": "Kampung Gembor"
+      }
+    ]
+  },
+  "worship": {
+    "totalCount": 17,
+    "facilities": [
+      {
+        "name": "Masjid",
+        "type": "Masjid",
+        "count": 17
+      }
+    ]
+  },
+  "sports": {
+    "totalCount": 12,
+    "facilities": [
+      {
+        "name": "Lapangan Sepak Bola",
+        "type": "Sepak Bola",
+        "count": 1
+      },
+      {
+        "name": "Lapangan Voli",
+        "type": "Voli",
+        "count": 7
+      },
+      {
+        "name": "Lapangan Tenis Meja",
+        "type": "Tenis Meja",
+        "count": 3
+      },
+      {
+        "name": "Lapangan Badminton",
+        "type": "Badminton",
+        "count": 1
+      }
+    ]
+  },
+  "government": {
+    "totalCount": 2,
+    "facilities": [
+      {
+        "name": "Kantor Desa Raksajaya",
+        "type": "Kantor Desa",
+        "address": "Kampung Gembor"
+      },
+      {
+        "name": "Balai Desa Raksajaya",
+        "type": "Balai Desa",
+        "address": "Kampung Gembor"
+      }
+    ]
+  }
+}

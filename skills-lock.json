@@ -1,0 +1,152 @@
+{
+  "skills": {
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "perhalus": {
+      "commit": "31f65f9eaa44c5f0e0d0d9c246f81cd93e0fc0e6",
+      "computedHash": "1ec7ca2ff75ccc178314ccf3c423606c9253506bcd5c72af532c3ab1f960262e",
+      "skillPath": "perhalus/SKILL.md",
+      "source": "adadidii/perhalus-skill",
+      "sourceType": "github"
+    },
+    "superior-accessibility": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "590549d8376dd2a47cee7438a054ae37de59b43fc905bc1f32ecf358ce3d5fd8",
+      "skillPath": "skills/superior-accessibility/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-api-security": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "6c09bb9757606261cc0c44928656a2014588981bc59622a30d32a57eb7567d0d",
+      "skillPath": "skills/superior-api-security/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-architecture": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "2ac9804298aa10fdceafb957bdb3132ebab3b6acda27ba30b40a9bdd4da00bf6",
+      "skillPath": "skills/superior-architecture/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-code-review": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "4db45517f16563616e525a3465ea93e89a6002a4a59439d2e6d1860723b10c98",
+      "skillPath": "skills/superior-code-review/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-comments": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "6fbfccead508a1d17e5abd4c61e670b988f74829733f91eeef01c948277a8bb6",
+      "skillPath": "skills/superior-comments/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-copywriting": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "da823f1f5dde6453e8920012ae8e67d65b1360f077a188bab3c1c7dbed283fc6",
+      "skillPath": "skills/superior-copywriting/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-database": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "5296a6caac65c064aa4c757eaa3a866c41c8a89446c8dd5607e0e1ee0deb141d",
+      "skillPath": "skills/superior-database/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-debugging": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "6e46f8730d75d084dcfa496793861d638c1e0edb5f892da8debe56efebf64d9f",
+      "skillPath": "skills/superior-debugging/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-delivery": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "6d57a08bbf4ec19582e05120416aac7691ff125b203cfda775326fcc08ca7065",
+      "skillPath": "skills/superior-delivery/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-docs": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "99d116016c00211427ef8a24fbdefef1c2cbf51dfe7daeef1dacd9ce09affbb0",
+      "skillPath": "skills/superior-docs/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-lean": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "b4e82e3501bc55575e4dd97e9dff28071fa85095377e928aff231abcfc7479cd",
+      "skillPath": "skills/superior-lean/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-logic": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "ab67245ebba5987764943f02022aa935716bf64a37281f5278b2a4ad83657a7a",
+      "skillPath": "skills/superior-logic/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-performance": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "c83484a4b30381e94e6583fadcad7494e3221c1a3d01ec11dc5075718d0e4b8b",
+      "skillPath": "skills/superior-performance/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-reliability": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "70ecaeaf53687043d90aadda2aeb446312e3cf4c65e9dceb0cc0ee495a744657",
+      "skillPath": "skills/superior-reliability/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-responsive": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "d3f5b27990c5b035cba3b56596246864428cf1df0ea50cb8719d6062a7b4cc5b",
+      "skillPath": "skills/superior-responsive/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-testing": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "67de1f36d3c812ebbe08cb0ce7fd1b7510efbcdf2ad61ccd287a340d57a027ab",
+      "skillPath": "skills/superior-testing/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-ui": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "1017f9aae7bb84b52dba76af9dcf60aa57767e3efd40df981d7c4f0dc7fd5229",
+      "skillPath": "skills/superior-ui/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-ui-audit": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "ce506dfd77c2aaac4d5be533f07c3fbbc1835af03846026bb5c78c57c2a3ef82",
+      "skillPath": "skills/superior-ui-audit/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    },
+    "superior-ux": {
+      "commit": "05ab441ea2f98ed84cae0fe120059128a6489da6",
+      "computedHash": "659c447c91267942d070fbd43546bc45f965af9d75e825284816e8495ad19784",
+      "skillPath": "skills/superior-ux/SKILL.md",
+      "source": "KodekaTeam/superior-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

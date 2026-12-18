@@ -1,0 +1,21 @@
+{
+  "period": "",
+  "head": {
+    "name": "",
+    "position": "Kepala Desa",
+    "photo": "",
+    "term": ""
+  },
+  "officials": [
+    {
+      "name": "",
+      "position": "",
+      "photo": "",
+      "description": "",
+      "isDraft": true
+    }
+  ],
+  "organizationChartImage": "",
+  "source": "",
+  "isDraft": true
+}

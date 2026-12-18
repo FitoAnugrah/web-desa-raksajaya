@@ -1,0 +1,90 @@
+{
+  "villageHead": {
+    "name": "Cecep Darmawan",
+    "photo": "government/kepala-desa.jpg",
+    "periodStart": "2019",
+    "periodEnd": "2027",
+    "quote": "Mari bersama-sama membangun Desa Raksajaya yang maju, sejahtera, dan berkeadilan untuk seluruh warga."
+  },
+  "apparatus": [
+    {
+      "id": "sekdes",
+      "name": "Uuy",
+      "position": "Sekretaris Desa",
+      "photo": "government/sekdes.jpg"
+    },
+    {
+      "id": "kaur-tu",
+      "name": "Santika",
+      "position": "Kaur TU & Umum",
+      "photo": "government/kaur-tu.jpg"
+    },
+    {
+      "id": "kaur-keuangan",
+      "name": "Habib Mutakin",
+      "position": "Kaur Keuangan",
+      "photo": "government/kaur-keuangan.jpg"
+    },
+    {
+      "id": "kaur-perencanaan",
+      "name": "Rindi Mustika",
+      "position": "Kaur Perencanaan",
+      "photo": "government/kaur-perencanaan.jpg"
+    },
+    {
+      "id": "kasi-pemerintahan",
+      "name": "Rani",
+      "position": "Kasi Pemerintahan",
+      "photo": "government/kasi-pemerintahan.jpg"
+    },
+    {
+      "id": "kasi-kesejahteraan",
+      "name": "Rudi Hartono",
+      "position": "Kasi Kesejahteraan",
+      "photo": "government/kasi-kesejahteraan.jpg"
+    },
+    {
+      "id": "kasi-pelayanan",
+      "name": "Leni Ramdani",
+      "position": "Kasi Pelayanan",
+      "photo": "government/kasi-pelayanan.jpg"
+    }
+  ],
+  "hamlets": [
+    {
+      "id": "dusun-raksajaya",
+      "name": "Dusun Raksajaya",
+      "headName": "Wawan Hermawan"
+    },
+    {
+      "id": "dusun-cikole",
+      "name": "Dusun Cikole",
+      "headName": "Wawan Hermawan"
+    },
+    {
+      "id": "dusun-burujul",
+      "name": "Dusun Burujul",
+      "headName": "Pepen Ependi"
+    },
+    {
+      "id": "dusun-banyuwaras",
+      "name": "Dusun Banyuwaras",
+      "headName": "Budi Sudarsono"
+    },
+    {
+      "id": "dusun-cimencek",
+      "name": "Dusun Cimencek",
+      "headName": "Supriatna"
+    }
+  ],
+  "staff": [
+    {
+      "name": "Abdul Fatah",
+      "role": "Operator Desa"
+    },
+    {
+      "name": "Dariana",
+      "role": "Penjaga Desa"
+    }
+  ]
+}

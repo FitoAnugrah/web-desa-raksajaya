@@ -1,0 +1,22 @@
+{
+  "office": {
+    "name": "Kantor Desa Raksajaya",
+    "address": {
+      "street": "Kampung Gembor, RT 021, RW 010",
+      "district": "Sodonghilir",
+      "regency": "Tasikmalaya",
+      "province": "Jawa Barat",
+      "postalCode": "46473"
+    },
+    "phone": "085302650566",
+    "email": "pemdesraksajaya@gmail.com"
+  },
+  "operationalHours": {
+    "weekdays": "07.30 - 15.00 WIB",
+    "weekend": "Tutup"
+  },
+  "coordinates": {
+    "latitude": -7.4917,
+    "longitude": 108.0858
+  }
+}

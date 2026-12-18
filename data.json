@@ -1,0 +1,197 @@
+{
+  "identitas_desa": {
+    "nama_desa": "Raksajaya",
+    "nama_resmi_desa": "Desa Raksajaya",
+    "kode_wilayah_kemendagri": "32.06.12.2010",
+    "nama_kecamatan": "Kecamatan Sodonghilir",
+    "nama_kabupaten": "Kabupaten Tasikmalaya",
+    "nama_provinsi": "Jawa Barat",
+    "alamat_kantor_desa": "Kp. Gembor, Desa Raksajaya, Kecamatan Sodonghilir, Kabupaten Tasikmalaya, Jawa Barat 46473",
+    "kode_pos": "46473",
+    "tahun_berdiri": 1981,
+    "total_luas_wilayah": {
+      "nilai": 463.8,
+      "satuan": "Ha"
+    },
+    "batas_wilayah": {
+      "utara": "Desa Cipaingeun (Kec. Sodonghilir)",
+      "selatan": "Desa Sepatnunggal (Kec. Sodonghilir)",
+      "timur": "Desa Cigunung (Kec. Parungponteng)",
+      "barat": "Desa Muncang (Kec. Sodonghilir)"
+    },
+    "koordinat_lokasi": {
+      "latitude": -7.4917,
+      "latitude_dms": "7°29′30″ LS",
+      "longitude": 108.0858,
+      "longitude_dms": "108°05′09″ BT"
+    }
+  },
+  "sejarah_desa": {
+    "sejarah_terbentuknya_desa": null,
+    "asal_usul_nama_desa": "Nama Raksajaya diambil dari 2 tokoh penting yaitu Raksa dan Jaya",
+    "tokoh_pendiri_desa": "Bapak Mayor Soleh",
+    "perkembangan_desa_dari_masa_ke_masa": [
+      {
+        "fase_atau_periode": "Masa Awal & Latar Kewilayahan",
+        "gambaran_perkembangan": "Secara historis, wilayah Sodonghilir merupakan kawasan pegunungan agraris, perkebunan, dan hutan rakyat yang dahulu berada di bawah lingkup Distrik Taraju (berpusat di Desa Muara sebelum pemekaran pemerintahan desa ke Sodonghilir pada tahun 1874). Permukiman penduduk di wilayah Raksajaya tumbuh dari kampung-kampung pertanian yang mengandalkan sektor persawahan dan hasil kebun."
+      },
+      {
+        "fase_atau_periode": "Penataan Administrasi & Pemekaran",
+        "gambaran_perkembangan": "Seiring bertambahnya jumlah penduduk dan kebutuhan pelayanan publik di Kecamatan Sodonghilir, Desa Raksajaya terbentuk sebagai desa definitif dengan kode wilayah Kemendagri 32.06.12.2010 dan pusat pemerintahan berlokasi di Kampung Gembor. Dalam dinamika penataan wilayahnya, administrasi desa ini sempat terbagi ke dalam 5 kedusunan (11 RW dan 28 RT) sebelum ditata kembali ke dalam 4 wilayah kedusunan (antara lain meliputi wilayah Gembor, Cikole, Cirukem, dan sekitarnya)."
+      },
+      {
+        "fase_atau_periode": "Era Otonomi Desa & Infrastruktur (2014–2020)",
+        "gambaran_perkembangan": "Bergulirnya program Dana Desa mendorong percepatan pembangunan fisik dan sosial dasar. Fokus pembangunan diarahkan pada pembukaan dan pengerasan akses jalan penghubung antarkampung (seperti ruas Cirukem dan Darmaga–Ciangsana), pembangunan Gedung Serba Guna desa, serta penguatan sarana pendidikan keagamaan dan pendidikan anak usia dini (PAUD)."
+      },
+      {
+        "fase_atau_periode": "Penguatan Ekonomi & Tata Kelola Modern (2021–Sekarang)",
+        "gambaran_perkembangan": "Desa Raksajaya mulai mengarahkan pembangunan pada kemandirian ekonomi warga melalui pengesahan badan hukum BUM Desa Amanah pada tahun 2021 serta penyesuaian perencanaan jangka menengah desa (RPJMDes 2019–2027) untuk menuntaskan infrastruktur jalan lingkungan dan pemberdayaan sektor pertanian/peternakan rakyat."
+      }
+    ],
+    "peristiwa_penting_dalam_sejarah_desa": [
+      {
+        "waktu": "2012",
+        "judul_peristiwa": "Penetapan Jaringan Infrastruktur Jalan Desa dalam RTRW Kabupaten",
+        "deskripsi": "Melalui Peraturan Daerah Kabupaten Tasikmalaya Nomor 2 Tahun 2012, ruas-ruas strategis di Desa Raksajaya—khususnya Jalan Cirukem – Kp. Cirukem dan Jalan Darmaga – Ciangsana—resmi ditetapkan sebagai bagian dari sistem jaringan jalan lokal pendukung pengembangan wilayah Kecamatan Sodonghilir."
+      },
+      {
+        "waktu": "Oktober 2018",
+        "judul_peristiwa": "Pembangunan dan Peresmian Madrasah Diniyah Desa",
+        "deskripsi": "Pemerintah Desa Raksajaya meresmikan fasilitas Madrasah Diniyah sebagai bagian dari penguatan sarana pendidikan keagamaan nonformal bagi anak-anak dan generasi muda setempat."
+      },
+      {
+        "waktu": "Maret 2019",
+        "judul_peristiwa": "Tuan Rumah Gebyar HIMPAUDI Tingkat Kecamatan",
+        "deskripsi": "Desa Raksajaya dipercaya menjadi tuan rumah kegiatan Gebyar Himpunan Pendidik dan Tenaga Kependidikan Anak Usia Dini Indonesia (HIMPAUDI) se-Kecamatan Sodonghilir yang menjadi momentum penting dalam pengembangan pendidikan usia dini di desa."
+      },
+      {
+        "waktu": "Akhir 2019",
+        "judul_peristiwa": "Pemilihan Kepala Desa (Pilkades) Serentak",
+        "deskripsi": "Pelaksanaan Pilkades demokratis yang diikuti oleh tiga bakal calon (Cecep Darmawan, Imabudi Rahayu, dan Asep Ridwan), yang kemudian menetapkan Cecep Darmawan sebagai Kepala Desa Raksajaya."
+      },
+      {
+        "waktu": "13 Juli 2021",
+        "judul_peristiwa": "Pendaftaran Resmi Badan Hukum BUM Desa Amanah",
+        "deskripsi": "Tonggak kelembagaan ekonomi desa melalui pendaftaran resmi BUM Desa Amanah sebagai unit penggerak usaha ekonomi masyarakat di tingkat desa."
+      },
+      {
+        "waktu": "Oktober 2024",
+        "judul_peristiwa": "Musyawarah Desa (Musdes) Penetapan Perubahan RPJMDes 2019–2027",
+        "deskripsi": "Bertempat di Gedung Serba Guna Desa Raksajaya, Pemerintah Desa bersama Badan Permusyawaratan Desa (BPD) menetapkan dokumen perubahan RPJMDes menyesuaikan perpanjangan masa jabatan kepala desa menjadi 8 tahun (2019–2027), dengan prioritas lanjutan pembangunan jalan di seluruh kedusunan."
+      },
+      {
+        "waktu": "November 2026",
+        "judul_peristiwa": "Penanganan Bencana Tanah Longsor",
+        "deskripsi": "Curah hujan tinggi memicu bencana tanah longsor di sejumlah titik di Kabupaten Tasikmalaya, termasuk di wilayah Desa Raksajaya yang sempat menutup akses jalan desa sebelum ditangani melalui kerja bakti warga dan koordinasi dengan BPBD."
+      }
+    ]
+  },
+  "profil_pemerintahan_desa": {
+    "perangkat_desa": {
+      "kepala_desa": "Cecep Darmawan",
+      "sekretaris_desa": "Uuy",
+      "kaur_tu_umum": "Santika",
+      "kaur_keuangan": "Habib Mutakin",
+      "kaur_perencanaan": "Rindi Mustika",
+      "kasi_pemerintahan": "Rani",
+      "kasi_kesejahteraan": "Rudi Hartono",
+      "kasi_pelayanan": "Leni Ramdani"
+    },
+    "kepala_dusun": [
+      {
+        "dusun": "Dusun Raksajaya",
+        "nama": "Wawan Hermawan"
+      },
+      {
+        "dusun": "Dusun Cikole",
+        "nama": "Wawan Hermawan"
+      },
+      {
+        "dusun": "Dusun Burujul",
+        "nama": "Pepen Ependi"
+      },
+      {
+        "dusun": "Dusun Banyuwaras",
+        "nama": "Budi Sudarsono"
+      },
+      {
+        "dusun": "Dusun Cimencek",
+        "nama": "Supriatna"
+      }
+    ],
+    "staf_desa": {
+      "operator_desa": "Abdul Fatah",
+      "penjaga_desa": "Dariana"
+    },
+    "struktur_organisasi": null,
+    "bagan_pemerintahan": null,
+    "visi": null,
+    "misi": null
+  },
+  "data_kependudukan": {
+    "jumlah_penduduk": 5046,
+    "jumlah_kepala_keluarga": 1734,
+    "jumlah_penduduk_berdasarkan_usia": {
+      "usia_0_17": 1458,
+      "usia_18_55": 760,
+      "usia_55_ke_atas": 2766
+    },
+    "jumlah_rt": 29,
+    "jumlah_rw": 11,
+    "jumlah_linmas": 29
+  },
+  "potensi_dan_ekonomi_desa": {
+    "potensi_pertanian": null,
+    "potensi_perkebunan": null,
+    "potensi_peternakan": null,
+    "umkm_desa": null,
+    "produk_unggulan_desa": null,
+    "industri_rumahan": null,
+    "kegiatan_ekonomi_masyarakat": null,
+    "foto_produk_umkm_dan_lokasi_usaha": null
+  },
+  "wisata_dan_kebudayaan": {
+    "tempat_wisata": null,
+    "tempat_bersejarah": null,
+    "kesenian_tradisional": null,
+    "tradisi_atau_adat_istiadat": null,
+    "kegiatan_kebudayaan": null,
+    "kuliner_khas_desa": null,
+    "festival_atau_acara_tahunan": null
+  },
+  "fasilitas_umum": {
+    "pendidikan": {
+      "ra": 3,
+      "paud": 3,
+      "sd": 3,
+      "mi": 1,
+      "smp": 1
+    },
+    "kesehatan": {
+      "puskesdes": 1
+    },
+    "ibadah": {
+      "masjid": 17
+    },
+    "olahraga": {
+      "lapangan_sepak_bola": 1,
+      "lapangan_voli": 7,
+      "lapangan_tenis_meja": 3,
+      "lapangan_badminton": 1
+    },
+    "pemerintahan": {
+      "kantor_desa": 1
+    },
+    "umum": {
+      "balai_desa": 1
+    }
+  },
+  "kontak_dan_lokasi": {
+    "alamat_kantor_desa": "Kp. Gembor, RT 021, RW 010, Desa Raksajaya",
+    "nomor_telepon_kantor_desa": "085302650566",
+    "email_resmi": "pemdesraksajaya@gmail.com",
+    "jam_operasional": "07.30 - 15.00",
+    "google_maps": null,
+    "media_sosial_resmi_desa": null
+  }
+}
