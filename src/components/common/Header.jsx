@@ -1,12 +1,37 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+
+const POTENSI_ITEMS = [
+  {
+    id: 'petani-aren',
+    label: 'Petani Aren',
+    path: '/petani-aren',
+    desc: 'Komoditas unggulan desa',
+  },
+  {
+    id: 'umkm',
+    label: 'UMKM Desa',
+    path: '/umkm',
+    desc: 'Direktori usaha warga',
+  },
+];
 
 export function Header({ siteData }) {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [potensiOpen, setPotensiOpen] = useState(false);
+  const dropdownRef = useRef(null);
   const location = useLocation();
+
   const isActive = (path) => location.pathname === path;
-  const navItems = siteData?.navigation?.filter(n => n.enabled) || [];
+  const isPotensiActive = location.pathname === '/petani-aren' || location.pathname === '/umkm';
+
+  const allNavItems = siteData?.navigation?.filter(n => n.enabled) || [];
+  const primaryNavItems = allNavItems.filter(
+    n => n.path !== '/petani-aren' && n.path !== '/umkm' && n.path !== '/kontak'
+  );
+  const contactItem = allNavItems.find(n => n.path === '/kontak') || { label: 'Kontak', path: '/kontak' };
+
   const hasTransparentHero =
     location.pathname === '/' ||
     location.pathname === '/profil' ||
@@ -17,122 +42,187 @@ export function Header({ siteData }) {
     location.pathname === '/umkm' ||
     location.pathname === '/kontak';
 
+  const isOverlay = hasTransparentHero && !isScrolled;
+
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
+    const handleScroll = () => setIsScrolled(window.scrollY > 40);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const headerBg = hasTransparentHero && !isScrolled 
-    ? 'rgba(20, 83, 45, 0)' 
-    : 'rgba(250,247,240,0.95)';
-  
-  const textColor = hasTransparentHero && !isScrolled ? '#ffffff' : 'var(--color-text-primary)';
-  const textColorMuted = hasTransparentHero && !isScrolled ? 'rgba(255,255,255,0.82)' : 'var(--color-text-secondary)';
-  const logoColor = hasTransparentHero && !isScrolled ? '#ffffff' : 'var(--sage)';
-  const logoTextColor = hasTransparentHero && !isScrolled ? 'var(--forest)' : '#ffffff';
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setPotensiOpen(false);
+      }
+    };
+    const handleKey = (e) => {
+      if (e.key === 'Escape') {
+        setPotensiOpen(false);
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKey);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKey);
+    };
+  }, []);
+
+  const closeAll = () => {
+    setIsOpen(false);
+    setPotensiOpen(false);
+  };
 
   return (
-    <header 
-      className="fixed top-0 left-0 right-0 z-50 py-3 transition-all duration-300" 
-      style={{ 
-        background: headerBg, 
-        backdropFilter: isScrolled || !hasTransparentHero ? 'blur(8px)' : 'none',
-        borderBottom: isScrolled || !hasTransparentHero ? '1px solid rgba(31,42,32,0.08)' : 'none'
-      }}
-    >
+    <header className={`site-header ${isOverlay ? 'is-overlay' : 'is-solid'}`}>
       <div className="wrap">
-        <div className="flex items-center justify-between">
+        <div className="site-header-inner">
           {/* Brand */}
           <Link
             to="/"
-            className="inline-flex items-center gap-3 min-h-[44px]"
+            onClick={closeAll}
+            className="site-brand"
             aria-label="Beranda Desa Raksajaya"
           >
-            <span 
-              className="w-10 h-10 rounded-full flex items-center justify-center font-display text-lg shrink-0 transition-colors" 
-              style={{ background: logoColor, color: logoTextColor }}
-            >
-              R
-            </span>
-            <span className="leading-tight">
-              <span className="block font-display text-xl transition-colors" style={{ color: textColor }}>Raksajaya</span>
-              <span 
-                className="block text-[11px] tracking-wide transition-colors" 
-                style={{ color: textColorMuted }}
-              >
-                Sodonghilir · Tasikmalaya
-              </span>
+            <span className="site-brand-mark">R</span>
+            <span className="site-brand-text">
+              <span className="site-brand-name">Raksajaya</span>
+              <span className="site-brand-sub">Sodonghilir · Tasikmalaya</span>
             </span>
           </Link>
 
-          {/* Desktop nav — pill links */}
-          <nav className="hidden md:flex items-center gap-1.5" aria-label="Navigasi utama">
-            {navItems.map((nav) => (
-              <Link
-                key={nav.id}
-                to={nav.path}
-                className="inline-flex items-center min-h-[44px] px-4 rounded-full text-sm font-medium transition-colors whitespace-nowrap"
-                style={{
-                  background: isActive(nav.path) ? 'rgba(22, 163, 74, 0.2)' : 'transparent',
-                  color: isActive(nav.path) ? (hasTransparentHero && !isScrolled ? '#ffffff' : 'var(--forest)') : textColor,
-                }}
-                onMouseEnter={(e) => { 
-                  if (!isActive(nav.path)) {
-                    e.currentTarget.style.background = hasTransparentHero && !isScrolled 
-                      ? 'rgba(255,255,255,0.1)' 
-                      : 'rgba(31,42,32,0.06)';
-                  }
-                }}
-                onMouseLeave={(e) => { 
-                  if (!isActive(nav.path)) {
-                    e.currentTarget.style.background = 'transparent';
-                  }
-                }}
-              >
-                {nav.label}
-              </Link>
-            ))}
+          {/* Desktop nav — floating pill dock + dropdown Potensi */}
+          <nav className="site-nav-desktop" aria-label="Navigasi utama">
+            <div className="site-nav-dock">
+              {primaryNavItems.map((nav) => (
+                <Link
+                  key={nav.id}
+                  to={nav.path}
+                  onClick={closeAll}
+                  className={`site-nav-link ${isActive(nav.path) ? 'is-active' : ''}`}
+                >
+                  {nav.label}
+                </Link>
+              ))}
+
+              {/* Dropdown Potensi (Petani Aren & UMKM) */}
+              <div className="site-nav-dropdown" ref={dropdownRef}>
+                <button
+                  type="button"
+                  onClick={() => setPotensiOpen(v => !v)}
+                  className={`site-nav-link site-nav-trigger ${isPotensiActive || potensiOpen ? 'is-active' : ''}`}
+                  aria-expanded={potensiOpen}
+                  aria-haspopup="menu"
+                >
+                  <span>Potensi</span>
+                  <svg
+                    className={`site-nav-chevron ${potensiOpen ? 'is-open' : ''}`}
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                      clipRule="evenodd"
+                    />
+                  </svg>
+                </button>
+
+                {potensiOpen && (
+                  <div className="site-nav-menu" role="menu">
+                    {POTENSI_ITEMS.map((item) => (
+                      <Link
+                        key={item.id}
+                        to={item.path}
+                        role="menuitem"
+                        onClick={closeAll}
+                        className={`site-nav-menu-item ${isActive(item.path) ? 'is-active' : ''}`}
+                      >
+                        <span className="site-nav-menu-title">{item.label}</span>
+                        <span className="site-nav-menu-desc">{item.desc}</span>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+
+            <Link
+              to={contactItem.path}
+              onClick={closeAll}
+              className={`site-nav-cta ${isActive(contactItem.path) ? 'is-active' : ''}`}
+            >
+              <span>{contactItem.label}</span>
+              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </Link>
           </nav>
 
           {/* Mobile button */}
           <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full transition-colors"
-            style={{ 
-              background: hasTransparentHero && !isScrolled ? 'rgba(255,255,255,0.1)' : 'rgba(31,42,32,0.06)', 
-              color: textColor 
-            }}
+            type="button"
+            onClick={() => setIsOpen(v => !v)}
+            className="site-mobile-toggle"
             aria-label={isOpen ? 'Tutup menu' : 'Buka menu'}
             aria-expanded={isOpen}
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               {isOpen
-                ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18L18 6M6 6l12 12" />
-                : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 7h16M4 12h16M4 17h16" />}
+                ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M6 18L18 6M6 6l12 12" />
+                : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M4 8h16M4 16h12" />}
             </svg>
           </button>
         </div>
 
-        {/* Mobile nav — rounded rows */}
+        {/* Mobile nav — floating editorial sheet */}
         {isOpen && (
-          <nav className="md:hidden mt-3 p-2 rounded-2xl flex flex-col" style={{ background: '#ffffff' }} aria-label="Navigasi mobile">
-            {navItems.map((nav) => (
-              <Link
-                key={nav.id}
-                to={nav.path}
-                onClick={() => setIsOpen(false)}
-                className="flink px-4 rounded-xl text-base font-medium"
-                style={{
-                  background: isActive(nav.path) ? 'var(--sage-light)' : 'transparent',
-                  color: isActive(nav.path) ? 'var(--forest)' : 'var(--color-text-primary)',
-                }}
-              >
-                {nav.label}
-              </Link>
-            ))}
+          <nav className="site-mobile-sheet" aria-label="Navigasi mobile">
+            <div className="site-mobile-group">
+              {primaryNavItems.map((nav, idx) => (
+                <Link
+                  key={nav.id}
+                  to={nav.path}
+                  onClick={closeAll}
+                  className={`site-mobile-link ${isActive(nav.path) ? 'is-active' : ''}`}
+                >
+                  <span className="site-mobile-idx">{String(idx + 1).padStart(2, '0')}</span>
+                  <span>{nav.label}</span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="site-mobile-potensi">
+              <p className="site-mobile-label">Potensi Desa</p>
+              <div className="site-mobile-potensi-grid">
+                {POTENSI_ITEMS.map((item) => (
+                  <Link
+                    key={item.id}
+                    to={item.path}
+                    onClick={closeAll}
+                    className={`site-mobile-potensi-card ${isActive(item.path) ? 'is-active' : ''}`}
+                  >
+                    <span className="site-mobile-potensi-title">{item.label}</span>
+                    <span className="site-mobile-potensi-desc">{item.desc}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <Link
+              to={contactItem.path}
+              onClick={closeAll}
+              className="btn btn-secondary site-mobile-cta"
+            >
+              <span>Hubungi Kantor Desa</span>
+              <svg className="btn-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </Link>
           </nav>
         )}
       </div>
