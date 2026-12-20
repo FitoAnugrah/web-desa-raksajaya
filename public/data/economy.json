@@ -1,0 +1,76 @@
+{
+  "featured": {
+    "id": "petani-aren",
+    "badge": "Potensi Unggulan",
+    "title": "Petani Aren Desa Raksajaya",
+    "subtitle": "Komoditas utama yang menjadi nilai jual desa",
+    "description": "Aktivitas penyadapan nira dan pengolahan aren menjadi salah satu penggerak ekonomi lokal masyarakat Desa Raksajaya.",
+    "photo": null,
+    "story": [
+      "Pohon aren tumbuh subur di kawasan perbukitan dan lahan rakyat Desa Raksajaya. Penyadapan nira serta pengolahan turunannya menjadi bagian dari mata pencaharian warga.",
+      "Tambahkan cerita lengkap, jumlah pengrajin, dusun sentra, serta keunggulan kualitas aren Desa Raksajaya langsung di file public/data/economy.json."
+    ],
+    "facts": [
+      { "label": "Komoditas", "value": "Gula & Nira Aren" },
+      { "label": "Lokasi", "value": "Desa Raksajaya" },
+      { "label": "Status", "value": "Potensi Unggulan" },
+      { "label": "Pengelola", "value": "Warga Lokal" }
+    ],
+    "highlights": [
+      "Produk khas desa",
+      "Dikelola warga lokal",
+      "Bahan alami pilihan"
+    ],
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Penyadapan Nira",
+        "description": "Warga menyadap nira segar dari pohon aren di kebun rakyat menggunakan peralatan tradisional."
+      },
+      {
+        "step": "02",
+        "title": "Penyaringan",
+        "description": "Nira hasil sadapan disaring terlebih dahulu untuk menjaga kebersihan dan kualitas rasa."
+      },
+      {
+        "step": "03",
+        "title": "Pemasakan",
+        "description": "Nira dimasak hingga mengental dengan suhu terjaga sampai siap dicetak atau diolah."
+      },
+      {
+        "step": "04",
+        "title": "Pengemasan & Pemasaran",
+        "description": "Produk aren yang sudah jadi dikemas rapi untuk memenuhi kebutuhan warga dan pembeli luar desa."
+      }
+    ],
+    "gallery": [
+      { "caption": "Kebun & pohon aren desa", "photo": null },
+      { "caption": "Proses pengolahan nira", "photo": null },
+      { "caption": "Hasil olahan gula aren", "photo": null }
+    ]
+  },
+  "umkm": [
+    {
+      "id": "umkm-1",
+      "name": "UMKM 1 — Isi nama usaha",
+      "category": "Kategori usaha",
+      "owner": "Isi nama pemilik",
+      "location": "Desa Raksajaya",
+      "description": "Tambahkan deskripsi singkat produk, keunggulan, atau cerita usaha di public/data/economy.json.",
+      "products": ["Produk utama 1", "Produk utama 2"],
+      "contact": null,
+      "photo": null
+    },
+    {
+      "id": "umkm-2",
+      "name": "UMKM 2 — Isi nama usaha",
+      "category": "Kategori usaha",
+      "owner": "Isi nama pemilik",
+      "location": "Desa Raksajaya",
+      "description": "Tambahkan deskripsi singkat produk, keunggulan, atau cerita usaha di public/data/economy.json.",
+      "products": ["Produk utama 1", "Produk utama 2"],
+      "contact": null,
+      "photo": null
+    }
+  ]
+}

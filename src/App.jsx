@@ -6,6 +6,8 @@ import { ProfilePage } from './pages/ProfilePage';
 import { GovernmentPage } from './pages/GovernmentPage';
 import { DemographicsPage } from './pages/DemographicsPage';
 import { FacilitiesPage } from './pages/FacilitiesPage';
+import { PetaniArenPage } from './pages/PetaniArenPage';
+import { UmkmPage } from './pages/UmkmPage';
 import { ContactPage } from './pages/ContactPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
@@ -21,6 +23,8 @@ export default function App() {
             <Route path="/pemerintahan" element={<GovernmentPage />} />
             <Route path="/demografi" element={<DemographicsPage />} />
             <Route path="/fasilitas" element={<FacilitiesPage />} />
+            <Route path="/petani-aren" element={<PetaniArenPage />} />
+            <Route path="/umkm" element={<UmkmPage />} />
             <Route path="/kontak" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

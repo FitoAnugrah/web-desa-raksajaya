@@ -39,6 +39,18 @@
       "enabled": true
     },
     {
+      "id": "petani-aren",
+      "label": "Petani Aren",
+      "path": "/petani-aren",
+      "enabled": true
+    },
+    {
+      "id": "umkm",
+      "label": "UMKM",
+      "path": "/umkm",
+      "enabled": true
+    },
+    {
       "id": "contact",
       "label": "Kontak",
       "path": "/kontak",

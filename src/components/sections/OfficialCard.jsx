@@ -1,13 +1,24 @@
-export function OfficialCard({ name, position }) {
+export function OfficialCard({ name, position, photo, size = 'md' }) {
+  const initials = name?.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase() || '?';
+  const avatarSize = size === 'lg' ? 'w-24 h-24 text-3xl' : 'w-16 h-16 text-xl';
+
   return (
-    <div className="flex items-center gap-4 py-4" style={{ borderBottom: '1px solid rgba(42,29,23,0.12)' }}>
-      <div className="w-11 h-11 rounded-full shrink-0 flex items-center justify-center font-display text-lg" style={{ background: '#dad5ca', color: '#2a1d17' }}>
-        {name?.charAt(0) || '?'}
+    <div className="official-card">
+      <div className={`official-avatar ${avatarSize}`}>
+        {photo ? (
+          <img
+            src={`/img/${photo}`}
+            alt={name}
+            className="w-full h-full object-cover rounded-full"
+            onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.nextSibling.style.display = 'flex'; }}
+          />
+        ) : null}
+        <span className="official-avatar-fallback" style={{ display: photo ? 'none' : 'flex' }}>
+          {initials}
+        </span>
       </div>
-      <div>
-        <p className="font-medium text-sm" style={{ color: '#2a1d17' }}>{name}</p>
-        <p className="text-xs" style={{ color: '#65564c' }}>{position}</p>
-      </div>
+      <p className="official-name">{name}</p>
+      <p className="official-position">{position}</p>
     </div>
   );
 }

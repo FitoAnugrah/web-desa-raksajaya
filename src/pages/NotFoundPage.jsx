@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 
 export function NotFoundPage() {
   return (
@@ -6,20 +6,16 @@ export function NotFoundPage() {
       <div className="wrap py-16 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div>
-            <h1 className="font-display text-4xl mb-4" style={{ color: '#2a1d17' }}>
-              Halaman profil desa tidak ditemukan
+            <h1 className="font-display text-4xl mb-6" style={{ color: 'var(--forest)', fontWeight: 700, lineHeight: 1.2 }}>
+              Halaman ini tidak tersedia
             </h1>
-            <p className="mb-8 max-w-md leading-relaxed" style={{ color: '#65564c' }}>
+            <p className="mb-8 max-w-md leading-relaxed" style={{ color: 'var(--color-text-secondary)', fontSize: '1.0625rem' }}>
               Halaman ini tidak tersedia di website Desa Raksajaya, Kecamatan Sodonghilir,
               Kabupaten Tasikmalaya. Kembali ke beranda untuk menjelajah profil, pemerintahan,
               demografi, dan fasilitas desa.
             </p>
-            <Link
-              to="/"
-              className="inline-flex items-center px-6 min-h-[44px] text-sm font-medium transition-transform hover:-translate-y-0.5"
-              style={{ background: '#456f3a', color: '#ffffff' }}
-            >
-              Lihat beranda desa
+            <Link to="/" className="btn btn-primary">
+              Lihat Beranda Desa
             </Link>
           </div>
           <Link to="/" className="photo-link block" aria-label="Kembali ke beranda desa">

@@ -1,0 +1,110 @@
+/* ===== DESIGN TOKENS - Sesuai steering design.md ===== */
+
+:root {
+  /* ── Palet utama (steering design.md) ───────────────
+     --forest  : hijau tua, primer, background dark section
+     --sage    : hijau daun, aksen, tombol utama
+     --cream   : krem hangat, background utama halaman
+     --sand    : pasir/krem gelap, background section kedua
+     --gold    : kuning padi, highlight kecil
+  ─────────────────────────────────────────────────── */
+  --forest:          #14532D;   /* Hijau tua primer */
+  --forest-dark:     #0F3D1F;   /* Hover state */
+  --sage:            #16A34A;   /* Hijau daun aksen/tombol */
+  --sage-dark:       #15803D;   /* Hover state */
+  --sage-light:      #DCFCE7;   /* Background highlight ringan */
+  --cream:           #FAF7F0;   /* Krem hangat, bg halaman */
+  --sand:            #F3EFE6;   /* Pasir, bg section bergantian */
+  --gold:            #E9B949;   /* Kuning padi highlight */
+  --gold-dark:       #D4A03A;   /* Hover state */
+
+  /* ── Alias semantik (dipakai di komponen) ─────────── */
+  --color-primary-dark:    var(--forest);
+  --color-primary:         var(--sage);
+  --color-primary-hover:   var(--sage-dark);
+  --color-bg-cream:        var(--cream);
+  --color-bg-sand:         var(--sand);
+  --color-accent-gold:     var(--gold);
+
+  /* ── Teks ──────────────────────────────────────────── */
+  --color-text-primary:   #1F2A1F;   /* Teks utama – steering */
+  --color-text-secondary: #4B5563;   /* Teks sekunder – steering */
+  --color-text-muted:     #6B7280;   /* Teks muted */
+  --color-text-on-dark:   #F0FDF4;   /* Teks di atas background gelap */
+
+  /* ── Gradasi hijau (decorative) ────────────────────── */
+  --color-leaf-50:  #f0fdf4;
+  --color-leaf-100: #dcfce7;
+  --color-leaf-200: #bbf7d0;
+  --color-leaf-300: #86efac;
+  --color-leaf-400: #4ade80;
+  --color-leaf-500: #22c55e;
+  --color-leaf-600: #16a34a;
+  --color-leaf-700: #15803d;
+  --color-leaf-800: #166534;
+  --color-leaf-900: #14532d;
+
+  /* ── Tipografi ──────────────────────────────────────── */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text:    "Figtree", system-ui, sans-serif;
+
+  /* ── Font sizes ─────────────────────────────────────── */
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+  --text-6xl:  3.75rem;    /* 60px */
+  --text-7xl:  4.5rem;     /* 72px */
+
+  /* ── Font weights ───────────────────────────────────── */
+  --font-normal:   400;
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+
+  /* ── Spacing (section padding 80–120px) ─────────────── */
+  --spacing-xs:  0.5rem;    /* 8px  */
+  --spacing-sm:  1rem;      /* 16px */
+  --spacing-md:  1.5rem;    /* 24px */
+  --spacing-lg:  2rem;      /* 32px */
+  --spacing-xl:  3rem;      /* 48px */
+  --spacing-2xl: 4rem;      /* 64px */
+  --spacing-3xl: 5rem;      /* 80px */
+  --spacing-4xl: 6rem;      /* 96px */
+  --spacing-5xl: 7.5rem;    /* 120px */
+
+  /* ── Border radius (16–24px sesuai steering) ─────────── */
+  --radius-sm:   0.5rem;    /* 8px  */
+  --radius-md:   0.75rem;   /* 12px */
+  --radius-lg:   1rem;      /* 16px */
+  --radius-xl:   1.25rem;   /* 20px */
+  --radius-2xl:  1.5rem;    /* 24px */
+  --radius-card: 1.25rem;   /* 20px default */
+  --radius-full: 9999px;
+
+  /* ── Shadows ────────────────────────────────────────── */
+  --shadow-sm:  0 1px 2px 0 rgba(0,0,0,0.05);
+  --shadow-md:  0 4px 6px -1px rgba(0,0,0,0.1);
+  --shadow-lg:  0 10px 15px -3px rgba(0,0,0,0.1);
+  --shadow-xl:  0 20px 25px -5px rgba(0,0,0,0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0,0,0,0.25);
+
+  /* ── Transitions ────────────────────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  /* ── Z-index ────────────────────────────────────────── */
+  --z-dropdown:       1000;
+  --z-sticky:         1020;
+  --z-fixed:          1030;
+  --z-modal-backdrop: 1040;
+  --z-modal:          1050;
+  --z-popover:        1060;
+  --z-tooltip:        1070;
+}
