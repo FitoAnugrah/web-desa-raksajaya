@@ -58,14 +58,32 @@ function resolvePhotoSrc(photo) {
 
 function FacilityPhotoSlot({ facility, categoryKey }) {
   const [failed, setFailed] = useState(false);
-  const src = resolvePhotoSrc(facility.photo || facility.image);
+  const [activeIdx, setActiveIdx] = useState(0);
+  const rawList = Array.isArray(facility.photos) && facility.photos.length > 0
+    ? facility.photos
+    : (facility.photo || facility.image ? [facility.photo || facility.image] : []);
+  const photoList = rawList.map(resolvePhotoSrc).filter(Boolean);
+  const hasMultiple = photoList.length > 1;
+  const src = photoList[activeIdx] || null;
+
+  const handlePrev = (e) => {
+    e.stopPropagation();
+    setFailed(false);
+    setActiveIdx((prev) => (prev - 1 + photoList.length) % photoList.length);
+  };
+
+  const handleNext = (e) => {
+    e.stopPropagation();
+    setFailed(false);
+    setActiveIdx((prev) => (prev + 1) % photoList.length);
+  };
 
   return (
     <div className="fac-photo-slot">
       {src && !failed ? (
         <img
           src={src}
-          alt={facility.name}
+          alt={hasMultiple ? `${facility.name} (${activeIdx + 1}/${photoList.length})` : facility.name}
           loading="lazy"
           className="fac-photo-img"
           onError={() => setFailed(true)}
@@ -80,6 +98,41 @@ function FacilityPhotoSlot({ facility, categoryKey }) {
       )}
       {facility.count != null && (
         <span className="fac-photo-count">{facility.count} unit</span>
+      )}
+      {hasMultiple && !failed && (
+        <>
+          <button
+            type="button"
+            className="fac-photo-nav fac-photo-prev"
+            onClick={handlePrev}
+            aria-label={`Foto sebelumnya untuk ${facility.name}`}
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            className="fac-photo-nav fac-photo-next"
+            onClick={handleNext}
+            aria-label={`Foto berikutnya untuk ${facility.name}`}
+          >
+            ›
+          </button>
+          <div className="fac-photo-dots" aria-label="Pilih foto">
+            {photoList.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                className={`fac-photo-dot ${idx === activeIdx ? 'is-active' : ''}`}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setFailed(false);
+                  setActiveIdx(idx);
+                }}
+                aria-label={`Tampilkan foto ${idx + 1}`}
+              />
+            ))}
+          </div>
+        </>
       )}
     </div>
   );
@@ -101,11 +154,9 @@ export function FacilitiesPage() {
       {/* ══ HEADER — full-bleed foto jernih + bar fakta garis tipis ══ */}
       <section className="profile-hero">
         <img
-          src="/img/photo-f114405882-960.jpg"
-          sizes="100vw"
-          alt="Kawasan fasilitas umum Desa Raksajaya"
+          src="/img/desa/balai-desa.jpeg"
+          alt="Balai Desa Raksajaya"
           fetchPriority="high"
-          decoding="async"
           className="hero-image"
         />
         <div className="profile-hero-scrim"></div>

@@ -5,7 +5,8 @@
       {
         "name": "Raudhatul Athfal",
         "type": "RA",
-        "count": 3
+        "count": 3,
+        "photo": "desa/ra.jpeg"
       },
       {
         "name": "Pendidikan Anak Usia Dini",
@@ -15,17 +16,20 @@
       {
         "name": "Sekolah Dasar",
         "type": "SD",
-        "count": 3
+        "count": 3,
+        "photo": "desa/sd.jpeg"
       },
       {
         "name": "Madrasah Ibtidaiyah",
         "type": "MI",
-        "count": 1
+        "count": 1,
+        "photo": "desa/mi-banyuwaras.jpg"
       },
       {
         "name": "Sekolah Menengah Pertama",
         "type": "SMP",
-        "count": 1
+        "count": 1,
+        "photo": "desa/smp.jpeg"
       }
     ]
   },
@@ -45,7 +49,12 @@
       {
         "name": "Masjid",
         "type": "Masjid",
-        "count": 17
+        "count": 17,
+        "photo": "desa/masjid-desa-1.jpeg",
+        "photos": [
+          "desa/masjid-desa-1.jpeg",
+          "desa/masjid-desa-2.jpeg"
+        ]
       }
     ]
   },
@@ -55,12 +64,14 @@
       {
         "name": "Lapangan Sepak Bola",
         "type": "Sepak Bola",
-        "count": 1
+        "count": 1,
+        "photo": "desa/lapangan-sepak-bola.jpeg"
       },
       {
         "name": "Lapangan Voli",
         "type": "Voli",
-        "count": 7
+        "count": 7,
+        "photo": "desa/lapangan-voli.jpeg"
       },
       {
         "name": "Lapangan Tenis Meja",
@@ -80,12 +91,14 @@
       {
         "name": "Kantor Desa Raksajaya",
         "type": "Kantor Desa",
-        "address": "Kampung Gembor"
+        "address": "Kampung Gembor",
+        "photo": "desa/kantor-desa.jpeg"
       },
       {
         "name": "Balai Desa Raksajaya",
         "type": "Balai Desa",
-        "address": "Kampung Gembor"
+        "address": "Kampung Gembor",
+        "photo": "desa/balai-desa.jpeg"
       }
     ]
   }

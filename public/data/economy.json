@@ -5,7 +5,8 @@
     "title": "Petani Aren Desa Raksajaya",
     "subtitle": "Komoditas utama yang menjadi nilai jual desa",
     "description": "Aktivitas penyadapan nira dan pengolahan aren menjadi salah satu penggerak ekonomi lokal masyarakat Desa Raksajaya.",
-    "photo": null,
+    "photo": "desa/petani-aren-2.jpg",
+    "heroPhoto": "/img/desa/petani-aren-hero.jpg",
     "story": [
       "Pohon aren tumbuh subur di kawasan perbukitan dan lahan rakyat Desa Raksajaya. Penyadapan nira serta pengolahan turunannya menjadi bagian dari mata pencaharian warga.",
       "Tambahkan cerita lengkap, jumlah pengrajin, dusun sentra, serta keunggulan kualitas aren Desa Raksajaya langsung di file public/data/economy.json."
@@ -44,11 +45,11 @@
       }
     ],
     "gallery": [
-      { "caption": "Kebun & pohon aren desa", "photo": null },
-      { "caption": "Proses pengolahan nira", "photo": null },
-      { "caption": "Hasil olahan gula aren", "photo": null }
+      { "caption": "Penyadapan nira di pohon aren", "photo": "desa/petani-aren-1.jpg" },
+      { "caption": "Petani memanjat pohon aren di kebun desa", "photo": "desa/petani-aren-2.jpg" }
     ]
   },
+  "umkmStatus": "coming_soon",
   "umkm": [
     {
       "id": "umkm-1",

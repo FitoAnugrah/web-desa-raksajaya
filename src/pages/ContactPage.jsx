@@ -157,12 +157,9 @@ export function ContactPage() {
       {/* ══ HEADER — full-bleed foto jernih + bar fakta garis tipis ══ */}
       <section className="profile-hero">
         <img
-          src="/img/photo-f163902486.jpg"
-          srcSet="/img/photo-f163902486-500.jpg 500w, /img/photo-f163902486-960.jpg 960w, /img/photo-f163902486-1280.jpg 1280w, /img/photo-f163902486.jpg 1600w"
-          sizes="100vw"
-          alt="Pemandangan pagi Desa Raksajaya"
+          src="/img/desa/kantor-desa.jpeg"
+          alt="Kantor Desa Raksajaya"
           fetchPriority="high"
-          decoding="async"
           className="hero-image"
         />
         <div className="profile-hero-scrim"></div>

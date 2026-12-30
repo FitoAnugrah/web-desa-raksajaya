@@ -228,8 +228,8 @@ export function HomePage() {
                   Komoditas unggulan dan usaha warga yang menggerakkan ekonomi Raksajaya.
                 </p>
               </div>
-              <Link to="/umkm" className="btn btn-secondary">
-                Lihat Semua UMKM
+              <Link to="/petani-aren" className="btn btn-secondary">
+                Jelajahi Petani Aren
                 <svg className="btn-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
@@ -246,6 +246,7 @@ export function HomePage() {
                       alt={economyData.featured.title}
                       loading="lazy"
                       className="fac-photo-img"
+                      style={{ objectPosition: 'center 35%' }}
                     />
                   ) : (
                     <div className="fac-photo-placeholder">
@@ -276,43 +277,58 @@ export function HomePage() {
                 </div>
               </Reveal>
 
-              {/* 2 Kartu UMKM */}
-              <div className="potensi-umkm-stack">
-                {(economyData.umkm || []).slice(0, 2).map((u, idx) => (
-                  <Reveal key={u.id || idx} delay={(idx + 1) * 90} className="potensi-umkm-card interactive-card">
-                    <div className="potensi-umkm-thumb">
-                      {u.photo ? (
-                        <img
-                          src={u.photo.startsWith('/') ? u.photo : `/img/${u.photo}`}
-                          alt={u.name}
-                          loading="lazy"
-                          className="fac-photo-img"
-                        />
-                      ) : (
-                        <div className="fac-photo-placeholder">
-                          <div className="fac-photo-placeholder-icon">
-                            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M3 7h18l-1.5 11.5A2 2 0 0117.5 20h-11a2 2 0 01-2-1.5L3 7zm3-3h12l1 3H5l1-3z" />
-                            </svg>
+              {/* UMKM — Coming Soon jika data belum tersedia */}
+              {economyData.umkmStatus === 'coming_soon' || !(economyData.umkm || []).length ? (
+                <Reveal delay={100} className="potensi-coming-card">
+                  <span className="umkm-coming-badge">Coming Soon</span>
+                  <h3 className="potensi-coming-title">UMKM Desa Segera Hadir</h3>
+                  <p className="potensi-desc">
+                    Direktori usaha mikro, kecil, dan menengah warga Desa Raksajaya sedang dalam tahap pendataan dan akan segera ditampilkan.
+                  </p>
+                  <div className="flex flex-wrap gap-3 mt-2">
+                    <Link to="/umkm" className="potensi-inline-link" style={{ marginTop: 0 }}>
+                      Lihat halaman UMKM →
+                    </Link>
+                  </div>
+                </Reveal>
+              ) : (
+                <div className="potensi-umkm-stack">
+                  {(economyData.umkm || []).slice(0, 2).map((u, idx) => (
+                    <Reveal key={u.id || idx} delay={(idx + 1) * 90} className="potensi-umkm-card interactive-card">
+                      <div className="potensi-umkm-thumb">
+                        {u.photo ? (
+                          <img
+                            src={u.photo.startsWith('/') ? u.photo : `/img/${u.photo}`}
+                            alt={u.name}
+                            loading="lazy"
+                            className="fac-photo-img"
+                          />
+                        ) : (
+                          <div className="fac-photo-placeholder">
+                            <div className="fac-photo-placeholder-icon">
+                              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M3 7h18l-1.5 11.5A2 2 0 0117.5 20h-11a2 2 0 01-2-1.5L3 7zm3-3h12l1 3H5l1-3z" />
+                              </svg>
+                            </div>
+                            <span className="fac-photo-placeholder-label">Foto UMKM</span>
                           </div>
-                          <span className="fac-photo-placeholder-label">Foto UMKM</span>
-                        </div>
-                      )}
-                    </div>
-                    <div className="potensi-umkm-body">
-                      <p className="fac-card-type">{u.category}</p>
-                      <h3 className="potensi-umkm-title">{u.name}</h3>
-                      <p className="potensi-desc-sm">{u.description}</p>
-                      {u.location && (
-                        <p className="potensi-umkm-loc">{u.location}</p>
-                      )}
-                      <Link to="/umkm" className="potensi-inline-link" style={{ marginTop: '6px' }}>
-                        Lihat detail UMKM →
-                      </Link>
-                    </div>
-                  </Reveal>
-                ))}
-              </div>
+                        )}
+                      </div>
+                      <div className="potensi-umkm-body">
+                        <p className="fac-card-type">{u.category}</p>
+                        <h3 className="potensi-umkm-title">{u.name}</h3>
+                        <p className="potensi-desc-sm">{u.description}</p>
+                        {u.location && (
+                          <p className="potensi-umkm-loc">{u.location}</p>
+                        )}
+                        <Link to="/umkm" className="potensi-inline-link" style={{ marginTop: '6px' }}>
+                          Lihat detail UMKM →
+                        </Link>
+                      </div>
+                    </Reveal>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         </section>
@@ -420,8 +436,8 @@ export function HomePage() {
         <div className="wrap">
           <Reveal className="cta-float-card">
             <img
-              src="/img/photo-f114405882-960.jpg"
-              alt="Pemandangan udara persawahan Desa Raksajaya"
+              src="/img/desa/gerbang-desa.jpeg"
+              alt="Gerbang Desa Raksajaya"
               loading="lazy"
               className="cta-float-img"
             />

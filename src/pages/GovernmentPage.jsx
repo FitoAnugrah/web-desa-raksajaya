@@ -22,11 +22,9 @@ export function GovernmentPage() {
       {/* ══ HEADER — full-bleed foto jernih + bar fakta garis tipis ══ */}
       <section className="profile-hero">
         <img
-          src="/img/photo-f114405882-960.jpg"
-          sizes="100vw"
-          alt="Hamparan persawahan Desa Raksajaya"
+          src="/img/desa/kantor-desa.jpeg"
+          alt="Kantor Desa Raksajaya"
           fetchPriority="high"
-          decoding="async"
           className="hero-image"
         />
         <div className="profile-hero-scrim"></div>
@@ -71,7 +69,7 @@ export function GovernmentPage() {
                 <img
                   src={`/img/${head.photo}`}
                   alt={head.name}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                   onError={e => { e.currentTarget.style.display = 'none'; e.currentTarget.nextSibling.style.display = 'flex'; }}
                 />
               ) : null}

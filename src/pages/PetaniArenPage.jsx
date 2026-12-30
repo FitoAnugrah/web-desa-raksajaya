@@ -21,7 +21,7 @@ export function PetaniArenPage() {
   const aren = data?.featured;
   if (!aren) return null;
 
-  const heroSrc = resolvePhoto(aren.photo) || '/img/photo-f197578047.jpg';
+  const heroSrc = resolvePhoto(aren.heroPhoto) || '/img/desa/petani-aren-hero.jpg';
 
   return (
     <div>
@@ -128,14 +128,20 @@ export function PetaniArenPage() {
               </h2>
             </Reveal>
 
-            <div className="aren-gallery-grid">
+            <div className="aren-gallery-grid aren-gallery-two">
               {aren.gallery.map((g, idx) => {
                 const src = resolvePhoto(g.photo);
                 return (
                   <Reveal key={idx} delay={idx * 80} className="aren-gallery-card">
-                    <div className="fac-photo-slot">
+                    <div className="fac-photo-slot aren-gallery-slot">
                       {src ? (
-                        <img src={src} alt={g.caption} loading="lazy" className="fac-photo-img" />
+                        <img
+                          src={src}
+                          alt={g.caption}
+                          loading="lazy"
+                          className="fac-photo-img"
+                          style={{ objectPosition: 'center 25%' }}
+                        />
                       ) : (
                         <div className="fac-photo-placeholder">
                           <div className="fac-photo-placeholder-icon">

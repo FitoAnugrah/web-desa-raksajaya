@@ -31,14 +31,9 @@ export function ProfilePage() {
       {/* ══ HEADER — full-bleed foto jernih + scrim tipis di bawah ══ */}
       <section className="profile-hero">
         <img
-          src="/img/photo-f163902486.jpg"
-          srcSet="/img/photo-f163902486-500.jpg 500w, /img/photo-f163902486-960.jpg 960w, /img/photo-f163902486-1280.jpg 1280w, /img/photo-f163902486.jpg 1600w"
-          sizes="100vw"
-          width="1600"
-          height="899"
-          alt="Pemandangan sawah dan perbukitan Desa Raksajaya"
+          src="/img/desa/gerbang-desa.jpeg"
+          alt="Gerbang Desa Raksajaya"
           fetchPriority="high"
-          decoding="async"
           className="hero-image"
         />
         <div className="profile-hero-scrim"></div>
@@ -223,7 +218,7 @@ export function ProfilePage() {
       {data.history?.importantEvents?.length > 0 && (
         <section
           className="photo-section events-photo"
-          style={{ backgroundImage: "url('/img/photo-f152722165-500.jpg')" }}
+          style={{ backgroundImage: "url('/img/photo-f163902486.jpg')" }}
         >
           <div className="photo-overlay-deep"></div>
           <div className="wrap" style={{ position: 'relative', zIndex: 2 }}>

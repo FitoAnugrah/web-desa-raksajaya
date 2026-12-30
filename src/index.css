@@ -2777,6 +2777,63 @@ img { display: block; }
   font-variant-numeric: tabular-nums;
 }
 
+.fac-photo-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(15, 61, 31, 0.72);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.fac-photo-nav:hover {
+  background: var(--forest);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.fac-photo-prev { left: 10px; }
+.fac-photo-next { right: 10px; }
+
+.fac-photo-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  background: rgba(15, 61, 31, 0.56);
+  backdrop-filter: blur(6px);
+}
+
+.fac-photo-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  border: none;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.fac-photo-dot.is-active {
+  width: 18px;
+  background: #ffffff;
+}
+
 .fac-card-content {
   padding: 20px;
   display: flex;
@@ -3632,8 +3689,19 @@ img { display: block; }
   gap: 20px;
 }
 
+.aren-gallery-two {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.aren-gallery-slot {
+  aspect-ratio: 4 / 5;
+}
+
 @media (max-width: 768px) {
-  .aren-gallery-grid {
+  .aren-gallery-grid,
+  .aren-gallery-two {
     grid-template-columns: 1fr;
   }
 }
@@ -4143,6 +4211,70 @@ img { display: block; }
 .site-mobile-cta {
   width: 100%;
   justify-content: center;
+}
+
+/* ── UMKM COMING SOON STATE ── */
+.umkm-coming-card {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 64px) clamp(24px, 5vw, 48px);
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px dashed rgba(20, 83, 45, 0.22);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.umkm-coming-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: rgba(233, 185, 73, 0.22);
+  color: var(--forest);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.umkm-coming-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 800;
+  color: var(--forest);
+  line-height: 1.2;
+}
+
+.umkm-coming-desc {
+  max-width: 48ch;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.potensi-coming-card {
+  background: var(--cream);
+  border: 1px dashed rgba(20, 83, 45, 0.22);
+  border-radius: 24px;
+  padding: clamp(32px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.potensi-coming-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 800;
+  color: var(--forest);
+  line-height: 1.25;
 }
 
 
